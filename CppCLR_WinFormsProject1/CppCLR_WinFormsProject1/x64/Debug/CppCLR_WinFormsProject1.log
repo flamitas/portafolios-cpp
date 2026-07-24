@@ -1,0 +1,2 @@
+﻿  Source.cpp
+E:\aleja\Desktop\portafolios c++\CppCLR_WinFormsProject1\CppCLR_WinFormsProject1\Source.cpp(1,1): fatal  error C1010: final de archivo inesperado al buscar la directiva de encabezado precompilado. Compruebe si olvidó agregar '#include "pch.h"' al código fuente?
